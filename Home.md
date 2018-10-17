@@ -18,3 +18,7 @@ An android application designed for communication between rescuers and victims d
 * How to get the location of the victim?
 * Can you make the application of the victim to act as a repeater of the messages (so that the range of communication can be increased)?
 
+## Work to be done:
+- [ ] Explore the use of different communication media (Bluetooth, Infrared, WiFi, etc) and decide which one is the most suitable for our project.
+- [ ] Come up with ideas for finding the location of the signal receiver (to the best accuracy).
+- [ ] Explore ways to make the receiver also act as a sender of the message (therefore act as a repeater). 
