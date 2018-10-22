@@ -23,8 +23,3 @@ RTT = 2 * (Propagation Delay)
 We can easily get the RTT value by calculating the time delay between the request message and the response message (more details on RTT calculation coming up...)  
   
 Hence we can get a relative distance of the receiver with respect to the sender.
-
-## Getting the location
-From the RTT calculation, we can determine the distance between the sender and the receiver. But we cannot determine the direction of the receiver. Hence the receiver can lie anywhere on the boundary of the circle whose radius is determined by the RTT.
-![Image 01](https://github.com/Rithesh17/ResQ/blob/master/Wiki_Images/Figure_1.jpg)
-Figure 1: The blue-bordered grey circle marks the circular zone centred around the sender (blue dark dot). The red dark dot marks the reciever (whose accurate location is to be found). The grey dotted lines mark the zone of detection of the receiver by the sender.
